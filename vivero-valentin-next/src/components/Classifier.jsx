@@ -1,7 +1,6 @@
 "use client";
 
-import React, { useState } from 'react';
-import { products } from '@/data/products';
+import React, { useState, useEffect } from 'react';
 import { useCart } from '@/context/CartContext';
 
 export default function Classifier() {
@@ -14,6 +13,18 @@ export default function Classifier() {
     const [pets, setPets] = useState('si');
     const [recommendations, setRecommendations] = useState([]);
     const [showResults, setShowResults] = useState(false);
+    const [productList, setProductList] = useState([]);
+
+    useEffect(() => {
+        fetch('/api/products')
+            .then(res => res.json())
+            .then(data => {
+                if (Array.isArray(data)) {
+                    setProductList(data);
+                }
+            })
+            .catch(err => console.error("Error fetching products in Classifier:", err));
+    }, []);
 
     const handleNext = () => {
         if (step < 3) {
@@ -30,7 +41,7 @@ export default function Classifier() {
     };
 
     const calculateRecommendations = () => {
-        let candidates = products.filter(p => p.category === 'interior' || p.category === 'exterior');
+        let candidates = productList.filter(p => p.category === 'interior' || p.category === 'exterior');
 
         // Light filters
         candidates = candidates.filter(p => {
@@ -49,7 +60,7 @@ export default function Classifier() {
 
         // If no candidate matches, fallback to general highly resistant ones
         if (candidates.length === 0) {
-            candidates = products.filter(p => p.id === 3 || p.id === 5); // Sansevieria and Lavanda
+            candidates = productList.filter(p => p.id === 3 || p.id === 5); // Sansevieria and Lavanda
         }
 
         // Sort: if user has pets ("si"), put pet-safe plants first

@@ -58,11 +58,11 @@ export default function Hero() {
                     {/* Trust badges */}
                     <div className="flex flex-col sm:flex-row gap-6 sm:gap-8">
                         <div className="flex items-center gap-3">
-                            <span className="text-lg text-terracotta"><i class="fa-solid fa-truck-fast"></i></span>
+                            <span className="text-lg text-terracotta"><i className="fa-solid fa-truck-fast"></i></span>
                             <span className="text-xs font-bold text-charcoal">Envío seguro y protegido</span>
                         </div>
                         <div className="flex items-center gap-3">
-                            <span className="text-lg text-terracotta"><i class="fa-solid fa-hand-holding-heart"></i></span>
+                            <span className="text-lg text-terracotta"><i className="fa-solid fa-hand-holding-heart"></i></span>
                             <span className="text-xs font-bold text-charcoal">Asesoría de por vida</span>
                         </div>
                     </div>

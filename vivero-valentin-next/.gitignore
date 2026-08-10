@@ -38,3 +38,5 @@ next-env.d.ts
 *.sln
 *.sw?
 .DS_Store
+
+/src/generated/prisma

@@ -42,6 +42,18 @@ export function CartProvider({ children }) {
         setCart(prevCart => prevCart.filter(item => item.id !== productId));
     };
 
+    const updateQuantity = (productId, delta) => {
+        setCart(prevCart => {
+            return prevCart.map(item => {
+                if (item.id === productId) {
+                    const newQty = item.quantity + delta;
+                    return newQty > 0 ? { ...item, quantity: newQty } : null;
+                }
+                return item;
+            }).filter(Boolean);
+        });
+    };
+
     const clearCart = () => {
         setCart([]);
     };
@@ -57,6 +69,7 @@ export function CartProvider({ children }) {
             cartSubtotal,
             addToCart,
             removeFromCart,
+            updateQuantity,
             clearCart,
             bumpCart
         }}>

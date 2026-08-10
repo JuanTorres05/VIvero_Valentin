@@ -63,15 +63,15 @@ export default function Navbar() {
                     {/* Brand Logo */}
                     <a href="#inicio" onClick={(e) => scrollToSection(e, 'inicio')} className="flex items-center gap-3 text-primary-dark group">
                         <svg className="text-primary group-hover:rotate-12 group-hover:scale-105 group-hover:text-terracotta transition-all duration-300" viewBox="0 0 100 100" width="38" height="38">
-                            <path d="M50 90 C50 90 50 60 50 10 M50 10 C35 25 15 45 15 65 C15 78 25 88 45 90 M50 10 C65 25 85 45 85 65 C85 78 75 88 55 90" stroke="currentColor" strokeWidth="3" stroke-linecap="round" fill="none" />
-                            <path d="M50 28 C40 30 28 27 20 21" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
-                            <path d="M50 40 C38 43 23 43 14 38" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
-                            <path d="M50 53 C36 58 20 60 12 59" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
-                            <path d="M50 67 C38 74 25 79 16 77" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
-                            <path d="M50 28 C60 30 72 27 80 21" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
-                            <path d="M50 40 C62 43 77 43 86 38" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
-                            <path d="M50 53 C64 58 80 60 88 59" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
-                            <path d="M50 67 C62 74 75 79 84 77" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
+                            <path d="M50 90 C50 90 50 60 50 10 M50 10 C35 25 15 45 15 65 C15 78 25 88 45 90 M50 10 C65 25 85 45 85 65 C85 78 75 88 55 90" stroke="currentColor" strokeWidth="3" strokeLinecap="round" fill="none" />
+                            <path d="M50 28 C40 30 28 27 20 21" stroke="currentColor" strokeWidth="3" strokeLinecap="round" fill="none"/>
+                            <path d="M50 40 C38 43 23 43 14 38" stroke="currentColor" strokeWidth="3" strokeLinecap="round" fill="none"/>
+                            <path d="M50 53 C36 58 20 60 12 59" stroke="currentColor" strokeWidth="3" strokeLinecap="round" fill="none"/>
+                            <path d="M50 67 C38 74 25 79 16 77" stroke="currentColor" strokeWidth="3" strokeLinecap="round" fill="none"/>
+                            <path d="M50 28 C60 30 72 27 80 21" stroke="currentColor" strokeWidth="3" strokeLinecap="round" fill="none"/>
+                            <path d="M50 40 C62 43 77 43 86 38" stroke="currentColor" strokeWidth="3" strokeLinecap="round" fill="none"/>
+                            <path d="M50 53 C64 58 80 60 88 59" stroke="currentColor" strokeWidth="3" strokeLinecap="round" fill="none"/>
+                            <path d="M50 67 C62 74 75 79 84 77" stroke="currentColor" strokeWidth="3" strokeLinecap="round" fill="none"/>
                         </svg>
                         <div className="flex flex-col">
                             <span className="font-heading text-lg font-bold tracking-tight leading-none text-primary-dark">Vivero Valentín</span>
