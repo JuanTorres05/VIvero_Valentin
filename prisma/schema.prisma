@@ -1,0 +1,37 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+
+model Product {
+  id            Int      @id @default(autoincrement())
+  name          String
+  spanishName   String
+  category      String
+  price         Float
+  careLevel     String
+  careLevelCode String
+  light         String
+  lightCode     String
+  petSafe       Boolean
+  image         String
+  description   String
+}
+
+model Order {
+  id        Int      @id @default(autoincrement())
+  customer  String
+  address   String
+  phone     String
+  total     Float
+  items     String   // Guardado como JSON stringified
+  createdAt DateTime @default(now())
+}
