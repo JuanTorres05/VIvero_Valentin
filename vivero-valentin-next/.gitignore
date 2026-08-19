@@ -19,8 +19,11 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# local env files
+# env files (NEVER COMMIT SECRETS TO GIT)
+.env
 .env*.local
+.env.production
+.env.development
 
 # vercel
 .vercel

@@ -31,7 +31,11 @@ export default function ProductModal() {
 
     const product = activeDetailProduct;
     const isPlant = product.category === 'interior' || product.category === 'exterior';
-    const categoryLabel = product.category === 'interior' ? 'Planta de Interior' : product.category === 'exterior' ? 'Planta de Exterior' : 'Accesorio de Diseño';
+    const categoryLabel = 
+        product.category === 'interior' ? 'Planta de Interior' : 
+        product.category === 'exterior' ? 'Planta de Exterior' : 
+        product.category === 'insumos' ? 'Insumos & Tierra' : 'Accesorio de Diseño';
+
 
     return (
         <div 

@@ -32,7 +32,8 @@ export default function Catalog() {
         { id: 'all', label: 'Todas' },
         { id: 'interior', label: 'Plantas de Interior' },
         { id: 'exterior', label: 'Plantas de Exterior' },
-        { id: 'accesorios', label: 'Macetas & Herramientas' }
+        { id: 'accesorios', label: 'Macetas & Herramientas' },
+        { id: 'insumos', label: 'Tierra, Semillas & Cuidado' }
     ];
 
     return (
@@ -72,7 +73,11 @@ export default function Catalog() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
                         {filteredProducts.map(product => {
                             const isPlant = product.category === 'interior' || product.category === 'exterior';
-                            const categoryLabel = product.category === 'interior' ? 'Interior' : product.category === 'exterior' ? 'Exterior' : 'Accesorio';
+                            const categoryLabel = 
+                                product.category === 'interior' ? 'Interior' : 
+                                product.category === 'exterior' ? 'Exterior' : 
+                                product.category === 'insumos' ? 'Insumos' : 'Accesorio';
+
                             
                             return (
                                 <div 
